@@ -1,6 +1,6 @@
 # k-mods
 
-> A Korean-curated catalog of Claude Code mods: 66 reviewed mods plus install bundles. Every external mod is pinned to the commit that was reviewed and labeled with what it can do on your machine.
+> A Korean-curated catalog of Claude Code mods: 67 reviewed mods plus install bundles. Every external mod is pinned to the commit that was reviewed and labeled with what it can do on your machine.
 
 Claude Code mods are an official Claude Code feature (version 2.1.287 or later). A mod is JavaScript or TypeScript code inside a plugin that receives events such as tool calls and prompt submissions, then changes how Claude Code behaves or what it draws.
 
@@ -8,7 +8,7 @@ Claude Code mods are an official Claude Code feature (version 2.1.287 or later).
 - English site: https://dogebi.github.io/k-mods/en/
 - GitHub: https://github.com/dogebi/k-mods
 - Machine-readable catalog: https://dogebi.github.io/k-mods/catalog.json
-- Built from k-mods commit 10e9d6a (2026-10-30)
+- Built from k-mods commit 03dd109 (2026-12-09)
 
 ## Install
 
@@ -63,6 +63,7 @@ Start with `starter@k-mods` for the recommended set. Run `/reload-plugins` to ap
 - [cache-panel](https://dogebi.github.io/k-mods/en/mods/cache-panel/) (cache-panel): A passive 50-minute prompt-cache reminder with keep-warm, ping-once or compact choices, each shown with a live cost estimate. Install: `/plugin install cache-panel@k-mods`. Access: Runs programs, Calls a model, Reads env/settings.
 - [context-bar](https://dogebi.github.io/k-mods/en/mods/context-bar/) (context-bar): Your context window as a stacked bar above the prompt, colored per category as /context does, with token counts and the compaction point. Install: `/plugin install context-bar@k-mods`. Access: Reads conversation.
 - [flightdeck](https://dogebi.github.io/k-mods/en/mods/flightdeck/) (flightdeck): A live terminal dashboard: model vitals, cost/context, an on-call architect, permission checks and subagent cards from real session events. Install: `/plugin install flightdeck@k-mods`. Access: Can hold/answer tool calls, Reads conversation.
+- [gpu-panel](https://dogebi.github.io/k-mods/en/mods/gpu-panel/) (gpu-panel): A panel under the prompt for shared GPU servers: which cards are busy and who is on them, your training jobs, plan limits and context, with effort, model and compact buttons. Install: `/plugin install gpu-panel@k-mods`. Access: Runs programs, Reads env/settings, Reads files.
 - [hud](https://dogebi.github.io/k-mods/en/mods/hud/) (hud): claude-hud 0.10.0 as a mod: model, project, git, context, usage, tools, agents, todos, alerts, budget, history, task summary, themes. Install: `/plugin install hud@k-mods`. Access: Runs programs, Writes files, Calls a model, Can hold/answer tool calls, Reads conversation, Reads env/settings, Reads files, Plays sound.
 - [mod-usage](https://dogebi.github.io/k-mods/en/mods/mod-usage/) (mod-usage): Shows context, 5-hour, and 7-day usage as gradient bars above the prompt. Desktop/VS Code only; 12 languages supported, not Korean yet. Install: `/plugin install mod-usage@k-mods`. Access: Runs programs, Reads env/settings.
 - [pr-pulse](https://dogebi.github.io/k-mods/en/mods/pr-pulse/) (pr-pulse): Live GitHub PR status in Claude Code: merge readiness, CI checks, review comments and your review queue, in a collapsible band and panes. Install: `/plugin install pr-pulse@k-mods`. Access: Runs programs, Submits prompts.
